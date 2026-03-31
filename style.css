@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: #1e1e2f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.calculator {
+    background: #2c2c3e;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    width: 300px;
+}
+
+/* Display */
+#display {
+    width: 100%;
+    height: 60px;
+    margin-bottom: 15px;
+    border: none;
+    outline: none;
+    font-size: 24px;
+    text-align: right;
+    padding: 10px;
+    border-radius: 10px;
+    background: #111;
+    color: #fff;
+}
+
+/* Buttons Grid */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* Buttons Style */
+button {
+    height: 55px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+    background: #3a3a4f;
+    color: white;
+    transition: 0.2s;
+}
+
+/* Hover Effect */
+button:hover {
+    background: #50506a;
+}
+
+/* Active Click */
+button:active {
+    transform: scale(0.95);
+}
+
+/* Special Buttons */
+.equals {
+    grid-row: span 2;
+    background: #ff9500;
+}
+
+.equals:hover {
+    background: #e08900;
+}
